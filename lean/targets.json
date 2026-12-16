@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-173733-62CA-ErdosLeastPrimeFactorExceedsQuadraticOffsetBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "eb2c8e9f514dce55bcf903dc660137ec52f20c2f4b151812bdd7d71eebbaee7b",
+      "source": {
+        "revision": "be6cc72b1853dc6c5b9daa337237d6f9cb3670e6",
+        "path": "README.md",
+        "sha256": "39e60634bf7c15fad1cc2d6c2ad53b0c5e63f1f9c6c2ac18c1fb94260957f5d5",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed p. 73 (PDF p. 3), the paragraph defining B, in the sentence beginning “I wonder if one can prove”.",
+        "prior_credit": "Paul Erdős posed the unconditional quadratic question. He also records a weaker bound from Huxley’s prime-gap result. Thomas F. Bloom indexes the question, and the Formal Conjectures authors give its Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every sufficiently large positive integer $n$, does there exist a positive integer $i$ such that $p(n+i)>i^2+1$?",
+          "title": "Erdős Problem 680 on exceeding the quadratic least-prime-factor bound",
+          "value": "The target makes the strict quadratic comparison explicit and requires a positive offset for every sufficiently large starting integer."
+        },
+        "zh": {
+          "statement": "对于每个充分大的正整数 $n$，是否都存在正整数 $i$，使得 $p(n+i)>i^2+1$？",
+          "title": "Erdős 第 680 题的最小素因子二次界问题",
+          "value": "该命题明确了二次界的严格不等式，并要求每个充分大的起点都存在一个正偏移。"
+        }
+      }
+    }
+  }
 }
